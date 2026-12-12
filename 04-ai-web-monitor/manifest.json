@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "AI Web Listing Monitor & Telegram Alerts",
+  "version": "2.1",
+  "description": "Monitors target web directories for new listings, classifies entries with Gemini AI, and sends real-time alerts to Telegram.",
+  "host_permissions": [
+    "https://example.com/*",
+    "https://api.telegram.org/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://example.com/listings/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

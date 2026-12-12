@@ -1,0 +1,17 @@
+Company,Contact Name,Email,Phone,Country,Revenue
+Acme Corp,John Smith,john.smith@acme.com,(415) 555-0101,USA,"$12,500"
+acme corp,John Smith, John.Smith@acme.com ,415-555-0101,usa,12500 USD
+  ACME CORP  ,JOHN SMITH,john.smith@acme.com,+1 415 555 0101,United States,"$12,500.00"
+BrightPath LLC,Maria Lopez,maria.lopez@brightpath.io,415.555.0199,United States,"$48,200"
+,,,,,
+Northwind Traders,Elena Petrova,elena@northwind.co,+44 20 7946 0958,UK,"£8,750"
+northwind traders,Elena Petrova,ELENA@NORTHWIND.CO,020 7946 0958,united kingdom,8750 GBP
+Summit Analytics,,,N/A,Canada,
+Globex Inc,David Chen,david.chen@globex.com,2125550142,usa,"$250,000"
+Anonymous Lead,,,,Germany,N/A
+Harbor & Co,Sophie Martin,sophie.martin@harbor.co,+33 1 42 68 53 00,France,"€15,000"
+Pinnacle Health,Robert Johnson,,555.010.8899,USA,12500
+  brightpath llc ,Maria  Lopez, maria.lopez@brightpath.io ,(415) 555-0199, UNITED STATES ,"$48,200 "
+Initech,Peter Gibbons,peter.gibbons@initech.com,1-512-555-0177,United States,N/A
+,,,,,
+Vandelay Industries,Art Vandelay,art@vandelay.com,+1 (718) 555-0133,usa,"$9,999"
